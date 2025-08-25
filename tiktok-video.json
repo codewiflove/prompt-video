@@ -1,0 +1,217 @@
+{
+  "video_details": {
+    "duration": "8_seconds",
+    "creator_profile": {
+      "type": "Perempuan Melayu bertudung",
+      "identity": "Muslimah",
+      "personality": "Friendly, energetic, relatable"
+    },
+    "location": {
+      "setting": "Rumah Malaysia (contoh: dapur, ruang tamu, bilik)",
+      "background_elements": ["natural light", "kemas", "authentic Malaysian vibe"],
+      "ambiance": "Homey, clean, relatable"
+    },
+    "language": {
+      "type": "Bahasa Melayu santai",
+      "tone": "Casual, conversational, friendly"
+    }
+  },
+  
+  "script_sections": [
+    {
+      "section": "hook",
+      "timing": "0-2_seconds",
+      "visual": {
+        "shot_type": "Close-up muka creator",
+        "expression": "Excited / curious",
+        "background": "Blur background",
+        "transition_in": "Fade in dengan music beat"
+      },
+      "text_overlay": {
+        "text": "Nak [benefit utama produk] dengan senang? 😍",
+        "animation": "Pop-up dari bawah",
+        "font_style": "Bold, white dengan outline hitam"
+      },
+      "voiceover": {
+        "script": "Eh korang, nak [benefit utama produk] kat mana-mana pun boleh tau!",
+        "tone": "Excited, cepat, energetic",
+        "emphasis": "[benefit utama produk]",
+        "delivery_speed": "Fast-paced"
+      },
+      "transition_out": "Quick zoom out tunjuk produk"
+    },
+    
+    {
+      "section": "demo_benefit",
+      "timing": "2-6_seconds",
+      "visual": {
+        "sequence": [
+          {
+            "action": "Tangan tunjuk cara guna produk",
+            "duration": "1_second",
+            "shot_type": "Close-up hands"
+          },
+          {
+            "action": "Tekan butang / tunjuk feature utama",
+            "duration": "1_second",
+            "shot_type": "Extreme close-up"
+          },
+          {
+            "action": "Produk berfungsi / tunjuk hasil",
+            "duration": "2_seconds",
+            "shot_type": "Side / medium shot"
+          },
+          {
+            "action": "Creator angkat produk tunjuk hasil",
+            "duration": "1_second",
+            "shot_type": "Medium shot creator dengan produk"
+          }
+        ]
+      },
+      "text_overlay": [
+        {
+          "text": "Sekali guna je!",
+          "timing": "2-3.5_seconds",
+          "animation": "Bounce in"
+        },
+        {
+          "text": "Hasil terus siap! ✨",
+          "timing": "4.5-6_seconds",
+          "animation": "Slide in dari kanan"
+        }
+      ],
+      "voiceover": {
+        "script": "Masuk bahan, tekan sekali je... tengok! Siap terus hasil macam ni!",
+        "tone": "Friendly, confident, demonstrative",
+        "emphasis": "sekali je, siap terus",
+        "delivery_speed": "Medium pace dengan pause untuk dramatic effect"
+      },
+      "transition_out": "Smooth swipe tunjuk hasil produk"
+    },
+    
+    {
+      "section": "call_to_action",
+      "timing": "6-8_seconds",
+      "visual": {
+        "shot_type": "Medium shot creator",
+        "action": "Creator pegang produk sambil senyum / thumbs up",
+        "expression": "Confident, persuasive",
+        "background": "Natural light cantik"
+      },
+      "text_overlay": [
+        {
+          "text": "PROMO GILA! 🔥",
+          "timing": "6-7_seconds",
+          "animation": "Explosive pop-up dengan shake effect",
+          "color": "Red bold dengan yellow outline"
+        },
+        {
+          "text": "Klik sekarang!",
+          "timing": "7-8_seconds",
+          "animation": "Pulsing button effect",
+          "color": "Bright green dengan white text"
+        }
+      ],
+      "voiceover": {
+        "script": "Klik link bawah cepat-cepat, tengah promo gila kat TikTok Shop!",
+        "tone": "Urgent, persuasive, enthusiastic",
+        "emphasis": "cepat-cepat, promo gila",
+        "delivery_speed": "Fast dengan urgency"
+      },
+      "transition_out": "Fade out dengan CTA button pulsing"
+    }
+  ],
+  
+  "production_guide": {
+    "shooting_tips": {
+      "lighting": "Natural light dari tingkap, avoid harsh shadows",
+      "camera_angles": [
+        "Close-up untuk facial expressions",
+        "Medium shot untuk product demo",
+        "Extreme close-up untuk feature penting"
+      ],
+      "props_needed": [
+        "Produk utama",
+        "Bahan sokongan (ikut produk)",
+        "Clean setup background"
+      ],
+      "outfit_suggestions": {
+        "tudung": "Matching dengan outfit, bright color",
+        "top": "Casual neat, solid color",
+        "accessories": "Minimal, fokus pada produk"
+      }
+    },
+    
+    "audio_setup": {
+      "background_music": {
+        "type": "Trending TikTok upbeat sound",
+        "volume": "30% (lebih rendah dari voiceover)",
+        "sync": "Beat drop masa transition penting"
+      },
+      "voiceover": {
+        "volume": "70% (dominant)",
+        "quality": "Clear, crisp recording",
+        "mic_placement": "Dekat untuk rasa intimate"
+      },
+      "sound_effects": [
+        {
+          "effect": "Click / pop sound",
+          "timing": "Masa tunjuk feature"
+        },
+        {
+          "effect": "Subtle product SFX",
+          "timing": "Semasa demo"
+        },
+        {
+          "effect": "Success 'ding'",
+          "timing": "Masa tunjuk hasil"
+        }
+      ]
+    },
+    
+    "editing_notes": {
+      "transitions": [
+        "Quick cuts untuk energy",
+        "Smooth swipe untuk reveal",
+        "Zoom effects untuk emphasis"
+      ],
+      "color_grading": "Warm, bright, cozy Malaysian vibes",
+      "text_timing": "Sync dengan voiceover untuk impact",
+      "final_cta": "End screen kuat dengan pulsing button"
+    }
+  },
+  
+  "hashtag_strategy": {
+    "primary_hashtags": [
+      "#TikTokShop",
+      "#PromoGila",
+      "#AffiliateMalaysia"
+    ],
+    "niche_hashtags": [
+      "#MuslimahLifestyle",
+      "#OOTDMalaysia",
+      "#GadgetMalaysia"
+    ],
+    "trending_hashtags": [
+      "#ViralMalaysia",
+      "#MustHave2024",
+      "#TikTokMadeMeBuyIt"
+    ]
+  },
+  
+  "performance_metrics": {
+    "target_engagement": "High completion rate (8 seconds)",
+    "expected_actions": [
+      "Clicks ke TikTok Shop link",
+      "Comments tanya link",
+      "Shares untuk save video",
+      "Follows untuk more reviews"
+    ],
+    "success_indicators": [
+      "View duration above 6 seconds",
+      "High CTR ke link",
+      "Positive comments",
+      "Requests untuk produk lain"
+    ]
+  }
+}
